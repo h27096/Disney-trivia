@@ -20,3 +20,18 @@ class Release(unittest.TestCase):
             publish(root)
             self.assertEqual(len(json.loads(live.read_text())), 101)
             self.assertEqual(json.loads(queue.read_text()), rows[101:])
+
+    def test_generated_batch(self):
+        from generate import fill
+        from publish import validate, key
+        bank = [['Who owns the green striped umbrella?', 'Sue','Paul','Dan','Jo']]
+        def fake(count, existing):
+            yield ['broken']
+            yield ['WHO owns the green striped umbrella!', 'Sue','Paul','Dan','Jo']
+            yield ['Who owns a striped green umbrella?', 'Sue','Paul','Dan','Jo']
+            for i in range(100):
+                yield [f'Question {i}?','A','B','C','D']
+        fresh = []
+        fill(bank, fresh, validate, key, fake)
+        self.assertEqual(len(fresh),100)
+        self.assertEqual(fresh[-1][0], 'Question 99?')

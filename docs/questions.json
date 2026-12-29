@@ -1,12 +1,702 @@
 [
- ["What does the clock strike when Cinderella’s magic wears off?", "Midnight", "Noon", "Nine", "Six"],
- ["Which city does Remy dream of cooking in?", "Paris", "Rome", "London", "Madrid"],
- ["What kind of animal is Sven in Frozen?", "Reindeer", "Moose", "Elk", "Horse"],
- ["Which instrument does Miguel play in Coco?", "Guitar", "Violin", "Trumpet", "Piano"],
- ["What does WALL-E find growing in the rubble?", "A plant", "A mushroom", "A coral reef", "A crystal"],
- ["Who teaches Mowgli about the bare necessities?", "Baloo", "Shere Khan", "Kaa", "Bagheera"],
- ["What is the name of Moana’s island home?", "Motunui", "Maui", "Kauai", "Oahu"],
- ["Which family runs the factory in Monsters, Inc. at the start of the film?", "Waternoose", "Sullivan", "Wazowski", "Boggs"],
- ["What does Carl use to lift his house in Up?", "Balloons", "Kites", "Propellers", "Rockets"],
- ["Which gift does Luisa have in Encanto?", "Super strength", "Healing", "Shape-shifting", "Seeing the future"]
+  [
+    "Whose head floats in a crystal ball in Disneyland’s Haunted Mansion?",
+    "Madame Leota",
+    "Constance Hatchaway",
+    "Little Leota",
+    "Madame Medusa"
+  ],
+  [
+    "When did Magic Kingdom open?",
+    "October 1, 1971",
+    "July 17, 1955",
+    "October 1, 1982",
+    "May 1, 1989"
+  ],
+  [
+    "What do the dwarfs mine in Seven Dwarfs Mine Train?",
+    "Diamonds",
+    "Gold",
+    "Coal",
+    "Silver"
+  ],
+  [
+    "Which village on Batuu do guests visit in Galaxy’s Edge?",
+    "Black Spire Outpost",
+    "Mos Eisley",
+    "Theed",
+    "Cloud City"
+  ],
+  [
+    "Which park features Mystic Point?",
+    "Hong Kong Disneyland",
+    "Tokyo DisneySea",
+    "Disneyland Paris",
+    "Shanghai Disneyland"
+  ],
+  [
+    "Which two shops can Racers cars visit before racing in Radiator Springs?",
+    "Luigi’s and Ramone’s",
+    "Flo’s and Lizzie’s",
+    "Sarge’s and Mater’s",
+    "Sally’s and Fillmore’s"
+  ],
+  [
+    "What creature do guests bond with on Avatar Flight of Passage?",
+    "Banshee (ikran)",
+    "Direhorse",
+    "Thanator",
+    "Tulkun"
+  ],
+  [
+    "Which EPCOT pavilion hosts the Three Caballeros boat ride?",
+    "Mexico",
+    "Norway",
+    "Japan",
+    "Morocco"
+  ],
+  [
+    "Which Disneyland restaurant overlooks Pirates of the Caribbean boats?",
+    "Blue Bayou",
+    "Café Orleans",
+    "River Belle Terrace",
+    "Plaza Inn"
+  ],
+  [
+    "Which Animal Kingdom attraction features a Yeti inside the Forbidden Mountain?",
+    "Expedition Everest",
+    "Kali River Rapids",
+    "DINOSAUR",
+    "Kilimanjaro Safaris"
+  ],
+  [
+    "Which California Adventure attraction became Guardians of the Galaxy – Mission: BREAKOUT!?",
+    "The Twilight Zone Tower of Terror",
+    "California Screamin’",
+    "Soarin’ Over California",
+    "Superstar Limo"
+  ],
+  [
+    "Who composed the synchronized score for Disneyland’s 2005 Space Mountain relaunch?",
+    "Michael Giacchino",
+    "John Williams",
+    "Alan Menken",
+    "Danny Elfman"
+  ],
+  [
+    "Which Disney World resort has a monorail running through its main building?",
+    "Contemporary",
+    "Polynesian Village",
+    "Grand Floridian",
+    "Wilderness Lodge"
+  ],
+  [
+    "Which miniature Frozen kingdom appears on Disneyland’s Storybook Land Canal Boats?",
+    "Arendelle",
+    "Corona",
+    "Agrabah",
+    "DunBroch"
+  ],
+  [
+    "What mountain towers over Blizzard Beach?",
+    "Mount Gushmore",
+    "Mount Mayday",
+    "Grizzly Peak",
+    "Big Thunder Mountain"
+  ],
+  [
+    "Which Jungle Cruise waterfall gives guests a view of the backside of water?",
+    "Schweitzer Falls",
+    "Paradise Falls",
+    "Niagara Falls",
+    "Victoria Falls"
+  ],
+  [
+    "What is the cantina in Galaxy’s Edge called?",
+    "Oga’s Cantina",
+    "Maz’s Castle",
+    "Chalmun’s Cantina",
+    "Docking Bay 7"
+  ],
+  [
+    "Which park features Pooh’s Hunny Hunt?",
+    "Tokyo Disneyland",
+    "Magic Kingdom",
+    "Disneyland Paris",
+    "Shanghai Disneyland"
+  ],
+  [
+    "Which attraction lies beneath Sleeping Beauty Castle in Disneyland Paris?",
+    "La Tanière du Dragon",
+    "Le Château de la Bête",
+    "La Galerie de la Belle au Bois Dormant",
+    "Le Passage Enchanté d’Aladdin"
+  ],
+  [
+    "Which EPCOT boat ride travels through greenhouses?",
+    "Living with the Land",
+    "Frozen Ever After",
+    "Gran Fiesta Tour",
+    "Journey Into Imagination"
+  ],
+  [
+    "What replaced Snow White’s Scary Adventures at Magic Kingdom on the same site?",
+    "Princess Fairytale Hall",
+    "Seven Dwarfs Mine Train",
+    "Enchanted Tales with Belle",
+    "Storybook Circus"
+  ],
+  [
+    "Which predator chased riders in Animal Kingdom’s DINOSAUR?",
+    "Carnotaurus",
+    "Allosaurus",
+    "Spinosaurus",
+    "Velociraptor"
+  ],
+  [
+    "About how fast do EPCOT Test Track cars go on the outdoor loop?",
+    "65 mph",
+    "45 mph",
+    "85 mph",
+    "105 mph"
+  ],
+  [
+    "How many of the six US Disney theme parks lack a central fairy-tale castle?",
+    "Four",
+    "One",
+    "Two",
+    "Three"
+  ],
+  [
+    "Which statue of Walt and Mickey stands in Disneyland’s central hub?",
+    "Partners",
+    "Storytellers",
+    "Sharing the Magic",
+    "Dreamers"
+  ],
+  [
+    "Which sister ship to Disney Magic entered service in 1999?",
+    "Disney Wonder",
+    "Disney Dream",
+    "Disney Wish",
+    "Disney Fantasy"
+  ],
+  [
+    "Which version of Mickey appears in Disney Magic’s bow artwork?",
+    "Sorcerer Mickey",
+    "Steamboat Willie",
+    "Band Concert Mickey",
+    "Brave Little Tailor Mickey"
+  ],
+  [
+    "Which animation-themed dining room debuted on Disney Magic with a black-and-white interior?",
+    "Animator’s Palate",
+    "Royal Court",
+    "Triton’s",
+    "Lumiere’s"
+  ],
+  [
+    "Which French restaurant on Disney Dream and Fantasy takes its name from a Pixar chef?",
+    "Remy",
+    "Palo",
+    "Enchanté",
+    "Marceline Market"
+  ],
+  [
+    "Which French restaurant on Disney Wish draws inspiration from Beauty and the Beast?",
+    "Enchanté",
+    "Remy",
+    "Palo Steakhouse",
+    "1923"
+  ],
+  [
+    "Whose statue greets guests in the Grand Hall of Disney Wish?",
+    "Cinderella",
+    "Ariel",
+    "Tiana",
+    "Rapunzel"
+  ],
+  [
+    "Who rides a magic carpet in Disney Treasure’s Grand Hall statue?",
+    "Aladdin and Jasmine",
+    "Belle and Beast",
+    "Anna and Kristoff",
+    "Flynn and Rapunzel"
+  ],
+  [
+    "Which Pinocchio song is the signature Disney Cruise Line horn tune?",
+    "When You Wish Upon a Star",
+    "Give a Little Whistle",
+    "I’ve Got No Strings",
+    "Hi-Diddle-Dee-Dee"
+  ],
+  [
+    "What is the adults-only pool on Disney Magic called?",
+    "Quiet Cove Pool",
+    "Goofy’s Pool",
+    "Mickey’s Pool",
+    "Donald’s Pool"
+  ],
+  [
+    "Where can snorkelers find submerged statues at Castaway Cay?",
+    "Snorkeling Lagoon",
+    "Pelican Plunge",
+    "Scuttle’s Cove",
+    "Spring-a-Leak"
+  ],
+  [
+    "Which pair of barbecue spots serves Castaway Cay’s family beaches?",
+    "Cookie’s BBQ and Cookie’s Too",
+    "Cabanas and Palo",
+    "Flo’s and Luigi’s",
+    "Daisy’s and Goofy’s"
+  ],
+  [
+    "Which ship features Arendelle: A Frozen Dining Adventure?",
+    "Disney Wish",
+    "Disney Dream",
+    "Disney Magic",
+    "Disney Destiny"
+  ],
+  [
+    "What is the Coco dining experience on Disney Treasure called?",
+    "Plaza de Coco",
+    "Casa Rivera",
+    "Marigold Market",
+    "Santa Cecilia Café"
+  ],
+  [
+    "Which ship features Pride Lands: Feast of The Lion King?",
+    "Disney Destiny",
+    "Disney Fantasy",
+    "Disney Treasure",
+    "Disney Magic"
+  ],
+  [
+    "Which Italian specialty restaurant overlooks the stern on Disney Magic?",
+    "Palo",
+    "Remy",
+    "Tiana’s Place",
+    "Triton’s"
+  ],
+  [
+    "Which cinema shows first-run films on Disney Dream?",
+    "Buena Vista Theatre",
+    "Wonderland Cinema",
+    "Never Land Cinema",
+    "El Capitan Theatre"
+  ],
+  [
+    "Where are Broadway-style shows performed on Disney Fantasy?",
+    "Walt Disney Theatre",
+    "Buena Vista Theatre",
+    "D Lounge",
+    "Studio Sea"
+  ],
+  [
+    "In which country is Meyer Werft’s Papenburg shipyard?",
+    "Germany",
+    "Finland",
+    "Italy",
+    "France"
+  ],
+  [
+    "Which color scheme is characteristic of Disney Cruise Line’s original ships?",
+    "Dark hull, white decks, yellow trim, red funnels",
+    "White hull, blue decks, red trim, gold funnels",
+    "Red hull, white decks, blue trim, black funnels",
+    "Blue hull, yellow decks, white trim, green funnels"
+  ],
+  [
+    "Which funnel houses the Disney Wish Tower Suite?",
+    "Forward funnel",
+    "Aft funnel",
+    "Both funnels",
+    "Neither funnel"
+  ],
+  [
+    "What lights up the sky on many Disney Pirate Nights at sea?",
+    "Fireworks",
+    "A drone parade",
+    "Skywriting planes",
+    "Floating lanterns"
+  ],
+  [
+    "Where can guests refill soda on Disney Magic’s pool deck at no extra charge?",
+    "Beverage Station",
+    "Cove Café",
+    "Palo",
+    "Guest Services"
+  ],
+  [
+    "Which Disney ship was scheduled to begin sailing from Singapore in 2026?",
+    "Disney Adventure",
+    "Disney Wonder",
+    "Disney Treasure",
+    "Disney Wish"
+  ],
+  [
+    "Which interactive mystery game uses enchanted artwork on Disney Dream and Fantasy?",
+    "Midship Detective Agency",
+    "Sorcerers of the Magic Kingdom",
+    "Agent P’s World Showcase Adventure",
+    "Disney Uncharted Adventure"
+  ],
+  [
+    "What is Disney Cruise Line’s loyalty program called?",
+    "Castaway Club",
+    "Disney Vacation Club",
+    "Club 33",
+    "Disney Rewards"
+  ],
+  [
+    "Which list names all seven dwarfs in Snow White?",
+    "Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy, Dopey",
+    "Doc, Grumpy, Happy, Sleepy, Bashful, Dizzy, Dopey",
+    "Doc, Grumpy, Smiley, Sleepy, Bashful, Sneezy, Dopey",
+    "Doc, Grouchy, Happy, Sleepy, Bashful, Sneezy, Dopey"
+  ],
+  [
+    "Where do boys turn into donkeys in Pinocchio?",
+    "Pleasure Island",
+    "Neverland",
+    "Treasure Island",
+    "Isla Nublar"
+  ],
+  [
+    "What is Cinderella’s horse called?",
+    "Major",
+    "Samson",
+    "Maximus",
+    "Philippe"
+  ],
+  [
+    "Which pink-and-purple cat disappears in Alice in Wonderland?",
+    "Cheshire Cat",
+    "Dinah",
+    "Figaro",
+    "Lucifer"
+  ],
+  [
+    "Where do the Lost Boys live in Peter Pan?",
+    "Neverland",
+    "Wonderland",
+    "Atlantica",
+    "Narnia"
+  ],
+  [
+    "Behind which restaurant do Lady and Tramp share spaghetti?",
+    "Tony’s",
+    "Gusteau’s",
+    "Tiana’s Palace",
+    "Luigi’s"
+  ],
+  [
+    "How does Merryweather change Maleficent’s curse on Aurora?",
+    "Sleep until true love’s kiss",
+    "Sleep for exactly a year",
+    "Loss of her voice",
+    "Transformation into a swan"
+  ],
+  [
+    "Which TV dog do the puppies watch in 101 Dalmatians?",
+    "Thunderbolt",
+    "Bolt",
+    "Copper",
+    "Dug"
+  ],
+  [
+    "What type of snake is Kaa in The Jungle Book?",
+    "Python",
+    "Cobra",
+    "Viper",
+    "Rattlesnake"
+  ],
+  [
+    "Which butler kidnaps the cats in The Aristocats?",
+    "Edgar Balthazar",
+    "Horace Badun",
+    "Jasper Badun",
+    "Percival McLeach"
+  ],
+  [
+    "Which rooster narrates Robin Hood?",
+    "Alan-a-Dale",
+    "Little John",
+    "Friar Tuck",
+    "Sir Hiss"
+  ],
+  [
+    "What is Prince Eric’s sheepdog called?",
+    "Max",
+    "Nana",
+    "Bruno",
+    "Percy"
+  ],
+  [
+    "What is Belle’s village called in the 2017 Beauty and the Beast?",
+    "Villeneuve",
+    "Montmartre",
+    "Colmar",
+    "Avignon"
+  ],
+  [
+    "Where does Aladdin live?",
+    "Agrabah",
+    "Rosas",
+    "Atlantica",
+    "Corona"
+  ],
+  [
+    "Who presents Simba to the animals at Pride Rock?",
+    "Rafiki",
+    "Zazu",
+    "Mufasa",
+    "Sarabi"
+  ],
+  [
+    "Which talking tree advises Pocahontas?",
+    "Grandmother Willow",
+    "Mother Oak",
+    "Grandmother Birch",
+    "Old Maple"
+  ],
+  [
+    "Which dancer befriends Quasimodo?",
+    "Esmeralda",
+    "Megara",
+    "Giselle",
+    "Jane"
+  ],
+  [
+    "Who initially works for Hades and falls for Hercules?",
+    "Megara",
+    "Hera",
+    "Calliope",
+    "Athena"
+  ],
+  [
+    "What name does Mulan use as a soldier?",
+    "Ping",
+    "Yao",
+    "Ling",
+    "Chien-Po"
+  ],
+  [
+    "Which gorilla raises Tarzan?",
+    "Kala",
+    "Terk",
+    "Kerchak",
+    "Tantor"
+  ],
+  [
+    "Who is Yzma’s muscular assistant?",
+    "Kronk",
+    "Pacha",
+    "Kuzco",
+    "Chicha"
+  ],
+  [
+    "Which Hawaiian island is home to Lilo and Nani?",
+    "Kauai",
+    "Maui",
+    "Oahu",
+    "Molokai"
+  ],
+  [
+    "What is Flynn Rider’s real name in Tangled?",
+    "Eugene Fitzherbert",
+    "Hans Westergaard",
+    "Jim Hawkins",
+    "John Smith"
+  ],
+  [
+    "Which kingdom do Elsa and Anna rule in Frozen’s two films?",
+    "Arendelle",
+    "Weselton",
+    "Corona",
+    "DunBroch"
+  ],
+  [
+    "What do the Madrigals call their magical home in Encanto?",
+    "Casita",
+    "Abuela",
+    "Milagro",
+    "Familia"
+  ],
+  [
+    "Where do Woody and Buzz enter a claw machine in Toy Story?",
+    "Pizza Planet",
+    "Al’s Toy Barn",
+    "Sunnyside",
+    "Poultry Palace"
+  ],
+  [
+    "Which rival scarer can camouflage himself in Monsters, Inc.?",
+    "Randall Boggs",
+    "Henry Waternoose",
+    "Fungus",
+    "George Sanderson"
+  ],
+  [
+    "What address appears on the diving mask in Finding Nemo?",
+    "P. Sherman, 42 Wallaby Way, Sydney",
+    "P. Sherman, 24 Wallaby Way, Sydney",
+    "P. Sherman, 42 Wombat Way, Sydney",
+    "P. Sherman, 42 Wallaby Way, Melbourne"
+  ],
+  [
+    "Which villain once called himself Incrediboy?",
+    "Syndrome",
+    "Underminer",
+    "Bomb Voyage",
+    "Screenslaver"
+  ],
+  [
+    "Which championship does Lightning McQueen chase in Cars?",
+    "Piston Cup",
+    "World Grand Prix",
+    "Hudson Trophy",
+    "Radiator Cup"
+  ],
+  [
+    "Which chef is known for “Anyone can cook” in Ratatouille?",
+    "Auguste Gusteau",
+    "Skinner",
+    "Anton Ego",
+    "Alfredo Linguini"
+  ],
+  [
+    "Which starliner houses humanity in WALL-E?",
+    "Axiom",
+    "Orion",
+    "Odyssey",
+    "Endeavour"
+  ],
+  [
+    "Where does Carl want to take his house in Up?",
+    "Paradise Falls",
+    "Angel Falls",
+    "Victoria Falls",
+    "Niagara Falls"
+  ],
+  [
+    "What craft does the witch in Brave practice in her cottage?",
+    "Woodcarving",
+    "Weaving",
+    "Pottery",
+    "Glassblowing"
+  ],
+  [
+    "What are the spheres that store Riley’s experiences in Inside Out?",
+    "Memory orbs",
+    "Personality islands",
+    "Thought bubbles",
+    "Dream capsules"
+  ],
+  [
+    "Which bridge connects the worlds of the living and dead in Coco?",
+    "Marigold Bridge",
+    "Rainbow Bridge",
+    "Moonlight Bridge",
+    "Petal Arch"
+  ],
+  [
+    "Where do new souls develop personalities in Soul?",
+    "The Great Before",
+    "The Great Beyond",
+    "The Zone",
+    "The Astral Plane"
+  ],
+  [
+    "In which seaside town do Luca and Alberto race?",
+    "Portorosso",
+    "Monterosso",
+    "Vernazza",
+    "Riomaggiore"
+  ],
+  [
+    "Which Canadian city is home to Mei in Turning Red?",
+    "Toronto",
+    "Montreal",
+    "Vancouver",
+    "Calgary"
+  ],
+  [
+    "Where do Ember and Wade live in Elemental?",
+    "Element City",
+    "Metroville",
+    "San Fransokyo",
+    "Monstropolis"
+  ],
+  [
+    "Which arcade game features Ralph as its villain?",
+    "Fix-It Felix, Jr.",
+    "Sugar Rush",
+    "Hero’s Duty",
+    "TurboTime"
+  ],
+  [
+    "Which older brother of Hiro invented Baymax?",
+    "Tadashi Hamada",
+    "Wasabi",
+    "Fred",
+    "Robert Callaghan"
+  ],
+  [
+    "Which Zootopia pop star does Shakira voice?",
+    "Gazelle",
+    "Judy Hopps",
+    "Dawn Bellwether",
+    "Fru Fru"
+  ],
+  [
+    "Which island is Moana’s home?",
+    "Motunui",
+    "Te Fiti",
+    "Lalotai",
+    "Mata Nui"
+  ],
+  [
+    "Which land must Raya reunite?",
+    "Kumandra",
+    "Heart",
+    "Fang",
+    "Tail"
+  ],
+  [
+    "Which kingdom does Magnifico rule in Wish?",
+    "Rosas",
+    "Avalor",
+    "Corona",
+    "Arendelle"
+  ],
+  [
+    "Where are Andy’s toys donated in Toy Story 3?",
+    "Sunnyside Daycare",
+    "Al’s Toy Barn",
+    "Pizza Planet",
+    "Tri-County Landfill"
+  ],
+  [
+    "Where does Dory search for her parents in Finding Dory?",
+    "Marine Life Institute",
+    "Sydney Aquarium",
+    "Monterey Marine College",
+    "Ocean Rescue Academy"
+  ],
+  [
+    "Which fraternity do Mike and Sulley join at Monsters University?",
+    "Oozma Kappa",
+    "Roar Omega Roar",
+    "Jaws Theta Chi",
+    "Slugma Slugma Kappa"
+  ],
+  [
+    "Which villain uses screens to hypnotize people in Incredibles 2?",
+    "Screenslaver",
+    "Syndrome",
+    "Underminer",
+    "Mirage"
+  ]
 ]

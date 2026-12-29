@@ -16,6 +16,14 @@ b{display:inline-block;color:#7050af;margin-right:12px}.right{background:#d3f7e5
 @media(max-width:550px){#answers{grid-template-columns:1fr}button{padding:12px}}
 </style>
 <main><small>✦ &nbsp; STARFALL &nbsp; ✦</small><h1>Disney Trivia</h1>
+<select aria-label="Choose a round" style="font:600 16px system-ui;padding:12px;border-radius:12px;margin-bottom:20px;background:#29245b;color:white;border:1px solid #afa6eb">
+<option>Quick mix · 10 questions</option>
+<option>1 · Theme Parks</option>
+<option>2 · Disney Cruise Line</option>
+<option>3 · Walt Disney Animation</option>
+<option>4 · Pixar & Modern Disney</option>
+<option>Latest 100</option>
+</select>
 <section><header><span id=count>Loading…</span><span id=score></span></header>
 <progress aria-label="Round progress" value=0 max=10></progress>
 <h2 tabindex=-1></h2><div id=answers></div><p role=status></p><button id=next hidden>Next question →</button></section>
@@ -32,7 +40,8 @@ function shuffle(list){
 }
 let bank, round, i, points
 function start(){
- round=shuffle(bank).slice(0,10)
+ const mode=$('select').selectedIndex
+ round=mode===0?shuffle(bank).slice(0,10):mode===5?shuffle(bank.slice(-100)):bank.slice((mode-1)*25,mode*25)
  i=points=0
  $('progress').max=round.length
  show()
@@ -83,6 +92,7 @@ try{
  bank=await (await fetch('questions.json',{cache:'no-store'})).json()
  if(!bank.length)throw Error()
  $('#total').textContent=bank.length+' questions'
+ $('select').onchange=start
  start()
 }catch{$('#count').textContent='Questions unavailable. Please reload.'}
 </script></html>

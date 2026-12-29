@@ -15,7 +15,7 @@ def validate(row):
         raise ValueError(f'Invalid question or repeated answer: {row!r}')
 
 
-def publish(root=Path('.')):
+def publish(root=Path("."), generate=False):
     today = datetime.now(timezone.utc).date().isoformat()
     stamp = root / 'last-release.txt'
     if stamp.exists() and stamp.read_text().strip() == today:
@@ -38,6 +38,9 @@ def publish(root=Path('.')):
         if identity not in seen:
             fresh.append(row)
             seen.add(identity)
+    if generate and len(fresh) < 100:
+        from generate import fill
+        fill(bank, fresh, validate, key)
     if len(fresh) < 100:
         print(f'::warning::Only {len(fresh)} unique questions queued. Need 100 to publish.')
         return
@@ -47,4 +50,4 @@ def publish(root=Path('.')):
 
 
 if __name__ == '__main__':
-    publish()
+    publish(generate=True)
