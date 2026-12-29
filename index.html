@@ -1,0 +1,5 @@
+---
+layout: null
+---
+{% capture quiz %}{% include_relative docs/index.html %}{% endcapture %}
+{{ quiz | replace: "'questions.json'", "'docs/questions.json'" }}
