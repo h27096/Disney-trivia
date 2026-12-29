@@ -27,7 +27,7 @@ button{overflow-wrap:anywhere}
 </style>
 <main><small>✦ &nbsp; STARFALL &nbsp; ✦</small><h1>Disney Trivia</h1>
 <section id=home><h2>How many questions?</h2>
-<div id=sizes></div><p>Mix multiple choice with typed answers.</p></section>
+<div id=sizes></div><p>60% open-ended · 40% multiple choice</p></section>
 <section id=quiz hidden><header><span id=count>Loading…</span><span id=score></span></header>
 <progress aria-label="Quiz progress" value=0 max=10></progress>
 <h2 tabindex=-1></h2><div id=answers></div><p role=status></p><button id=next hidden>Next question →</button></section>
@@ -69,7 +69,7 @@ function start(size){
  const eligible=pool.filter(([q,a])=>!/(these|following|alongside|release order|which list)/i.test(q)
   && (aliases[a] || /^[a-zA-ZÀ-ž’ -]{3,22}$/.test(a))
   && !/ and | or |sleep until/i.test(a))
- typed=new Set(eligible.slice(0,Math.round(size*.3)))
+ typed=new Set(eligible.slice(0,Math.round(size*0.6)))
  round=shuffle([...typed,...pool.filter(row=>!typed.has(row)).slice(0,size-typed.size)])
  $('#home').hidden=true
  $('#quiz').hidden=$('#menu').hidden=false

@@ -1,6 +1,6 @@
 # Starfall • Disney Trivia
 
-Choose 10, 30, 50 or 100 questions. Each quiz mixes 30% typed answers with multiple choice. Skips reveal the answer and earn no point.
+Choose 10, 30, 50 or 100 questions. Each quiz mixes 60% typed answers with 40% multiple choice. Skips reveal the answer and earn no point.
 
 ## GitHub setup
 
