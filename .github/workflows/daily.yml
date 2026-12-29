@@ -9,9 +9,15 @@ permissions:
 concurrency: daily-trivia
 jobs:
   release:
+    outputs:
+      hosted: ${{ steps.hosting.outputs.hosted }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - id: hosting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "hosted=$(gh api repos/$GITHUB_REPOSITORY --jq .has_pages)" >> "$GITHUB_OUTPUT"
       - run: python3 -m unittest
       - run: python3 publish.py
         env:
@@ -26,7 +32,7 @@ jobs:
           git push
   pages:
     needs: release
-    if: vars.PUBLISH_PAGES == 'true' && github.ref == 'refs/heads/main'
+    if: needs.release.outputs.hosted == 'true' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: read

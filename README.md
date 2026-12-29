@@ -5,7 +5,7 @@ Play four themed rounds of 25, a random set of ten, or the most recent 100. Keep
 ## GitHub setup
 
 1. Push the entire project including .github/workflows to main. Enable GitHub Actions and GitHub Models. Allow workflow commits to main.
-2. To host publicly, select GitHub Actions in Settings → Pages. Under Settings → Secrets and variables → Actions → Variables, create PUBLISH_PAGES with value true.
+2. To host publicly, select GitHub Actions in Settings → Pages. The workflow detects whether Pages is enabled.
 3. Run Daily trivia from Actions to generate and deploy the first additional 100. The schedule runs at 06:17 UTC. GitHub can delay scheduled runs or disable schedules after 60 days of inactivity in public repositories.
 
 ## Adding questions
