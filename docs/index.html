@@ -14,22 +14,26 @@ button:enabled:hover{border-color:#8256ce;background:#f6edff}button:disabled{cur
 b{display:inline-block;color:#7050af;margin-right:12px}.right{background:#d3f7e5;border-color:#24926e}.wrong{background:#ffe1de;border-color:#cd514e}
 #next{background:#5635a5;color:white;padding:13px 32px;border:none}#next:hover{background:#432489}footer{margin-top:32px;font-size:13px;color:#e4dcff}p{font-weight:600}p:empty{margin:0}
 @media(max-width:550px){#answers{grid-template-columns:1fr}button{padding:12px}}
+
+#sizes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+#sizes button{text-align:center;font-size:26px;color:#5635a5}
+#sizes span{display:block;font-size:14px}
+form{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+input{font:inherit;padding:14px;border:2px solid #c6b5eb;border-radius:14px;min-width:0;flex:1 1 220px}
+form button{flex:auto;text-align:center}
+#menu{background:transparent;color:white;padding:8px 14px;margin-top:24px;border:1px solid #ffffff80;font-size:14px}
+#menu:hover{background:#ffffff20}
+button{overflow-wrap:anywhere}
 </style>
 <main><small>✦ &nbsp; STARFALL &nbsp; ✦</small><h1>Disney Trivia</h1>
-<select aria-label="Choose a round" style="font:600 16px system-ui;padding:12px;border-radius:12px;margin-bottom:20px;background:#29245b;color:white;border:1px solid #afa6eb">
-<option>Quick mix · 10 questions</option>
-<option>1 · Theme Parks</option>
-<option>2 · Disney Cruise Line</option>
-<option>3 · Walt Disney Animation</option>
-<option>4 · Pixar & Modern Disney</option>
-<option>Latest 100</option>
-</select>
-<section><header><span id=count>Loading…</span><span id=score></span></header>
-<progress aria-label="Round progress" value=0 max=10></progress>
+<section id=home><h2>How many questions?</h2>
+<div id=sizes></div><p>Mix multiple choice with typed answers.</p></section>
+<section id=quiz hidden><header><span id=count>Loading…</span><span id=score></span></header>
+<progress aria-label="Quiz progress" value=0 max=10></progress>
 <h2 tabindex=-1></h2><div id=answers></div><p role=status></p><button id=next hidden>Next question →</button></section>
-<footer>Unofficial fan quiz &nbsp; ✦ &nbsp; <span id=total></span></footer></main>
+<button id=menu hidden>Change quiz length</button><footer>Unofficial fan quiz &nbsp; ✦ &nbsp; <span id=total></span></footer></main>
 <script type=module>
-const $=s=>document.querySelector(s), next=$('#next'), title=$('h2'), answers=$('#answers')
+const $=s=>document.querySelector(s), next=$('#next'), title=$('#quiz h2'), answers=$('#answers')
 function shuffle(list){
  const arr=[...list]
  for(let i=arr.length-1;i>0;i--){
@@ -38,31 +42,86 @@ function shuffle(list){
  }
  return arr
 }
-let bank, round, i, points
-function start(){
- const mode=$('select').selectedIndex
- round=mode===0?shuffle(bank).slice(0,10):mode===5?shuffle(bank.slice(-100)):bank.slice((mode-1)*25,mode*25)
+const aliases={
+ 'Madame Leota':['Madam Leota','Leota'],
+ 'Banshee (ikran)':['banshee','ikran','mountain banshee'],
+ 'Disney Wonder':['Wonder'],'Disney Wish':['Wish'],'Disney Destiny':['Destiny'],'Disney Adventure':['Adventure'],
+ 'Contemporary':['Contemporary Resort','Disney’s Contemporary Resort'],
+ 'Blue Bayou':['Blue Bayou Restaurant'],'Four':['4'],'65 mph':['65','65 miles per hour'],
+ 'Megara':['Meg'],'Randall Boggs':['Randall'],'Edgar Balthazar':['Edgar'],
+ 'Tadashi Hamada':['Tadashi'],'Screenslaver':['Evelyn Deavor'],
+ 'Auguste Gusteau':['Gusteau'],'Cheshire Cat':['Cheshire'],
+ 'Sunnyside Daycare':['Sunnyside'],'Python':['Indian rock python']
+}
+function normalize(value){
+ return value.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase()
+  .trim().replace(/^(the|an|a)\s+/,'').replace(/&/g,'and').replace(/[^a-z0-9]/g,'')
+}
+let bank, round, typed, i, points
+function home(){
+ $('#home').hidden=false
+ $('#quiz').hidden=$('#menu').hidden=true
+ $('#sizes button').focus()
+}
+$('#menu').onclick=home
+function start(size){
+ const pool=shuffle(bank)
+ const eligible=pool.filter(([q,a])=>!/(these|following|alongside|release order|which list)/i.test(q)
+  && (aliases[a] || /^[a-zA-ZÀ-ž’ -]{3,22}$/.test(a))
+  && !/ and | or |sleep until/i.test(a))
+ typed=new Set(eligible.slice(0,Math.round(size*.3)))
+ round=shuffle([...typed,...pool.filter(row=>!typed.has(row)).slice(0,size-typed.size)])
+ $('#home').hidden=true
+ $('#quiz').hidden=$('#menu').hidden=false
  i=points=0
  $('progress').max=round.length
  show()
+ title.focus()
 }
 function show(){
  answers.replaceChildren()
- $('p').textContent=''
+ $('#quiz p').textContent=''
  $('progress').value=i
  $('#score').textContent='★ '+points+' correct'
  next.hidden=true
  if(i===round.length){
-  $('#count').textContent='Round complete'
+  $('#count').textContent='Quiz complete'
   title.textContent='You scored '+points+' out of '+i+'!'
   next.textContent='Play again'
   next.hidden=false
-  next.onclick=start
+  next.onclick=()=>start(round.length)
   return
  }
  $('#count').textContent='Question '+(i+1)+' of '+round.length
  const [question,...options]=round[i]
  title.textContent=question
+ function finish(correct){
+  if(!next.hidden)return
+  if(correct)points++
+  $('#quiz p').textContent=correct?'Correct!':'The answer is '+options[0]+'.'
+  $('#score').textContent='★ '+points+' correct'
+  $('progress').value=++i
+  next.hidden=false
+  next.textContent=i===round.length?'See results':'Next question →'
+  next.onclick=()=>{show();title.focus()}
+  next.focus()
+ }
+ if(typed.has(round[i])){
+  answers.innerHTML='<form><input aria-label="Your answer" placeholder="Type your answer" autocomplete="off" required maxlength="120"><button>Check answer</button><button type=button>Skip</button></form>'
+  const form=$('form'), input=$('input')
+  function submit(skip){
+   const value=normalize(input.value)
+   if(!skip&&!value){input.focus();return}
+   const answer=options[0]
+   const correct=!skip&&[answer,...(aliases[answer]||[])].some(a=>normalize(a)===value)
+   for(const control of form.elements)control.disabled=true
+   input.className=correct?'right':'wrong'
+   finish(correct)
+  }
+  form.onsubmit=e=>{e.preventDefault();submit(false)}
+  form.lastElementChild.onclick=()=>submit(true)
+  return
+ }
  shuffle(options).forEach((option,index)=>{
   const button=document.createElement('button')
   const letter=document.createElement('b')
@@ -72,19 +131,14 @@ function show(){
   if(option===options[0]) button.dataset.correct='yes'
   button.onclick=()=>{
    const correct=option===options[0]
-   if(correct) points++
+
    for(const item of answers.children){
     item.disabled=true
     if(item.dataset.correct)item.className='right'
    }
    if(!correct)button.className='wrong'
-   $('p').textContent=correct?'Correct!':'The answer is '+options[0]+'.'
-   $('#score').textContent='★ '+points+' correct'
-   $('progress').value=++i
-   next.hidden=false
-   next.textContent=i===round.length?'See results':'Next question →'
-   next.onclick=()=>{show();title.focus()}
-   next.focus()
+   finish(correct)
+
   }
  })
 }
@@ -92,7 +146,11 @@ try{
  bank=await (await fetch('questions.json',{cache:'no-store'})).json()
  if(!bank.length)throw Error()
  $('#total').textContent=bank.length+' questions'
- $('select').onchange=start
- start()
-}catch{$('#count').textContent='Questions unavailable. Please reload.'}
+ for(const size of [10,30,50,100]){
+  const button=document.createElement('button')
+  button.innerHTML=size+'<span>questions</span>'
+  button.onclick=()=>start(size)
+  $('#sizes').append(button)
+ }
+}catch{$('#home h2').textContent='Questions unavailable. Please reload.'}
 </script></html>

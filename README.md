@@ -1,6 +1,6 @@
 # Starfall • Disney Trivia
 
-Play four themed rounds of 25, a random set of ten, or the most recent 100. Keep the original 100 rows in order for the themed rounds.
+Choose 10, 30, 50 or 100 questions. Each quiz mixes 30% typed answers with multiple choice. Skips reveal the answer and earn no point.
 
 ## GitHub setup
 
