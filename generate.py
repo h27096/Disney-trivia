@@ -38,10 +38,13 @@ def candidates(count, existing):
         except HTTPError as error:
             if error.code not in (429, 500, 502, 503, 504):
                 raise
-            time.sleep(30)
+            if attempt >= 2:
+                return
+            time.sleep(15)
         except (json.JSONDecodeError, TimeoutError) as error:
             print(type(error).__name__, str(error)[:80], flush=True)
-            continue
+            if attempt >= 2:
+                return
 
 
 def words(question):
@@ -49,7 +52,7 @@ def words(question):
         'the a an what which who where when is was are of in on at to for does did name'.split())
 
 
-def fill(bank, fresh, validate, key, source=candidates):
+def model_fill(bank, fresh, validate, key, source):
     known = bank + fresh
     seen = {key(r[0]) for r in known}
     facts = [(words(r[0]), key(r[1])) for r in known]
@@ -72,4 +75,54 @@ def fill(bank, fresh, validate, key, source=candidates):
         known.append(row)
         if len(fresh)==100:
             return
-    raise RuntimeError('Insufficient unique questions from GitHub Models. Retry Daily trivia.')
+
+
+
+def fill(bank, fresh, validate, key, source=candidates):
+    from urllib.error import URLError
+    try:
+        model_fill(bank, fresh, validate, key, source)
+    except (URLError, KeyError, TypeError, IndexError, AttributeError, TimeoutError) as error:
+        print('Model unavailable:', type(error).__name__)
+    if len(fresh) < 100:
+        print('Using film reserve for', 100-len(fresh), 'questions')
+        reserve(bank, fresh, key)
+    for row in fresh:
+        validate(row)
+
+
+def reserve(bank, fresh, key):
+    """Build questions from curated film data when model output falls short."""
+    from pathlib import Path
+    from itertools import combinations, permutations
+    films = [line.split('|') for line in Path(__file__).with_name('films.txt').read_text().splitlines()]
+    rng = random.SystemRandom()
+    seen = {key(row[0]) for row in bank + fresh}
+    pool = []
+    for year, title, a, b in films:
+        others = [f for f in films if f[1] != title]
+        years = sorted(others, key=lambda f: abs(int(year)-int(f[0])))[:7]
+        pool.append([f'In which year did {title} first premiere?', year,
+                     *[f[0] for f in rng.sample(years, 3)]])
+        pool.append([f'Which of these films features both {a} and {b}?', title,
+                     *[f[1] for f in rng.sample(others, 3)]])
+        pool.append([f'Who appears alongside {a} in {title}?', b,
+                     *[f[3] for f in rng.sample(others, 3)]])
+    rng.shuffle(pool)
+    triples = list(combinations(films, 3))
+    rng.shuffle(triples)
+    for first, middle, last in triples:
+        if len(pool) >= len(seen) + 300:
+            break
+        titles = [f[1] for f in (first, middle, last)]
+        choices = [' → '.join(p) for p in permutations(titles)]
+        pool.append([f'What is the release order of {", ".join(sorted(titles))}, earliest first?',
+                     choices[0], *rng.sample(choices[1:], 3)])
+    for row in pool:
+        identity = key(row[0])
+        if identity not in seen:
+            fresh.append(row)
+            seen.add(identity)
+            if len(fresh) == 100:
+                return
+    raise RuntimeError('Film reserve exhausted. Add films or queued questions.')

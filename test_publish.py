@@ -35,3 +35,14 @@ class Release(unittest.TestCase):
         fill(bank, fresh, validate, key, fake)
         self.assertEqual(len(fresh),100)
         self.assertEqual(fresh[-1][0], 'Question 99?')
+
+    def test_reserve(self):
+        from publish import key, validate
+        from generate import fill
+        bank = json.loads(Path('docs/questions.json').read_text())
+        for day in range(3):
+            fresh = []
+            fill(bank, fresh, validate, key, lambda *_: [])
+            self.assertEqual(len(fresh), 100)
+            bank.extend(fresh)
+            self.assertEqual(len(set(key(r[0]) for r in bank)), len(bank))
