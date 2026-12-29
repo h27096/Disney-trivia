@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Disney Trivia • Starfall</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 95%,#604098 0%,#242363 53%,#0c1031 96%);min-height:100svh;color:white;font:16px system-ui;display:grid;place-items:center;text-align:center;padding:32px 16px}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle,#fff9 1px,transparent 1.6px) 0 0/137px 109px,radial-gradient(circle,#ffda8059 1px,transparent 2px) 20px 10px/83px 151px;z-index:-1}
+main{width:min(100%,680px)}small{color:#ffdd91;font-weight:800;letter-spacing:4px}h1{font: bold clamp(42px,8vw,74px) Georgia;margin:8px 0 28px;letter-spacing:-2px}
+section{background:#fffaf0;color:#222044;padding:clamp(20px,5vw,40px);border-radius:26px;box-shadow:0 9px #b6a3df,0 30px 70px #09092566}
+header{display:flex;justify-content:space-between;font-size:14px;font-weight:bold;color:#6140a2}progress{width:100%;accent-color:#8155d6;height:10px;margin-top:14px}
+h2{font: bold clamp(24px,4vw,32px)/1.22 Georgia;margin:28px auto}
+#answers{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+button{font:600 16px system-ui;cursor:pointer;background:white;color:inherit;border:2px solid #e5def2;border-radius:15px;padding:16px;text-align:left}
+button:enabled:hover{border-color:#8256ce;background:#f6edff}button:disabled{cursor:default;opacity:1}
+b{display:inline-block;color:#7050af;margin-right:12px}.right{background:#d3f7e5;border-color:#24926e}.wrong{background:#ffe1de;border-color:#cd514e}
+#next{background:#5635a5;color:white;padding:13px 32px;border:none}#next:hover{background:#432489}footer{margin-top:32px;font-size:13px;color:#e4dcff}p{font-weight:600}p:empty{margin:0}
+@media(max-width:550px){#answers{grid-template-columns:1fr}button{padding:12px}}
+</style>
+<main><small>✦ &nbsp; STARFALL &nbsp; ✦</small><h1>Disney Trivia</h1>
+<section><header><span id=count>Loading…</span><span id=score></span></header>
+<progress aria-label="Round progress" value=0 max=10></progress>
+<h2 tabindex=-1></h2><div id=answers></div><p role=status></p><button id=next hidden>Next question →</button></section>
+<footer>Unofficial fan quiz &nbsp; ✦ &nbsp; <span id=total></span></footer></main>
+<script type=module>
+const $=s=>document.querySelector(s), next=$('#next'), title=$('h2'), answers=$('#answers')
+function shuffle(list){
+ const arr=[...list]
+ for(let i=arr.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1))
+  ;[arr[i],arr[j]]=[arr[j],arr[i]]
+ }
+ return arr
+}
+let bank, round, i, points
+function start(){
+ round=shuffle(bank).slice(0,10)
+ i=points=0
+ $('progress').max=round.length
+ show()
+}
+function show(){
+ answers.replaceChildren()
+ $('p').textContent=''
+ $('progress').value=i
+ $('#score').textContent='★ '+points+' correct'
+ next.hidden=true
+ if(i===round.length){
+  $('#count').textContent='Round complete'
+  title.textContent='You scored '+points+' out of '+i+'!'
+  next.textContent='Play again'
+  next.hidden=false
+  next.onclick=start
+  return
+ }
+ $('#count').textContent='Question '+(i+1)+' of '+round.length
+ const [question,...options]=round[i]
+ title.textContent=question
+ shuffle(options).forEach((option,index)=>{
+  const button=document.createElement('button')
+  const letter=document.createElement('b')
+  letter.textContent='ABCD'[index]
+  button.append(letter,option)
+  answers.append(button)
+  if(option===options[0]) button.dataset.correct='yes'
+  button.onclick=()=>{
+   const correct=option===options[0]
+   if(correct) points++
+   for(const item of answers.children){
+    item.disabled=true
+    if(item.dataset.correct)item.className='right'
+   }
+   if(!correct)button.className='wrong'
+   $('p').textContent=correct?'Correct!':'The answer is '+options[0]+'.'
+   $('#score').textContent='★ '+points+' correct'
+   $('progress').value=++i
+   next.hidden=false
+   next.textContent=i===round.length?'See results':'Next question →'
+   next.onclick=()=>{show();title.focus()}
+   next.focus()
+  }
+ })
+}
+try{
+ bank=await (await fetch('questions.json',{cache:'no-store'})).json()
+ if(!bank.length)throw Error()
+ $('#total').textContent=bank.length+' questions'
+ start()
+}catch{$('#count').textContent='Questions unavailable. Please reload.'}
+</script></html>
