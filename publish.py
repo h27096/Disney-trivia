@@ -42,7 +42,7 @@ def publish(root=Path("."), generate=False):
         from generate import fill
         fill(bank, fresh, validate, key)
     if len(fresh) < 100:
-        print(f'::warning::Only {len(fresh)} unique questions queued. Need 100 to publish.')
+        print(f'Only {len(fresh)} unique questions queued. Need 100 to publish.')
         return
     for path, data in [(live, bank + fresh[:100]), (queue, fresh[100:])]:
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')

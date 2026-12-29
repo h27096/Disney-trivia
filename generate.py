@@ -13,15 +13,15 @@ def candidates(count, existing):
               'Disney Imagineering', 'Disney shorts', 'Disney film production']
     rng = random.SystemRandom()
     rng.shuffle(topics)
-    for attempt in range(12):
+    for attempt in range(18):
         topic = topics[attempt % len(topics)]
-        prior = rng.sample(existing, min(60, len(existing)))
-        prompt = (f'Write {min(20,count+4)} distinct family-friendly multiple choice trivia questions '
+        prior = rng.sample(existing, min(25, len(existing)))
+        prompt = (f'Write {min(10,count+2)} distinct family-friendly multiple choice trivia questions '
                   f'about {topic}. Choose varied lesser-known subjects. Use only established, '
                   'unambiguous facts, one correct answer each. No lyrics, no spoilers in prompts. '
                   'Return JSON {"rows":[["question?","correct","wrong","wrong","wrong"]]}. '
                   'Avoid these facts: ' + json.dumps([r[0] for r in prior]))
-        data = dict(model='openai/gpt-4.1-mini', max_tokens=3500,
+        data = dict(model='openai/gpt-4.1-mini', max_tokens=2000,
                     response_format={'type':'json_object'},
                     messages=[dict(role='user', content=prompt)])
         request = urllib.request.Request('https://models.github.ai/inference/chat/completions',
@@ -33,12 +33,14 @@ def candidates(count, existing):
                 content = json.load(response)['choices'][0]['message']['content']
             rows = json.loads(content).get('rows', [])
             if isinstance(rows, list):
+                print('Received rows', len(rows), flush=True)
                 yield from rows
         except HTTPError as error:
             if error.code not in (429, 500, 502, 503, 504):
                 raise
             time.sleep(30)
-        except (json.JSONDecodeError, TimeoutError):
+        except (json.JSONDecodeError, TimeoutError) as error:
+            print(type(error).__name__, str(error)[:80], flush=True)
             continue
 
 
