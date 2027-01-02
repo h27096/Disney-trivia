@@ -3498,5 +3498,705 @@
     "Onward → Pocahontas → Oliver & Company",
     "Pocahontas → Oliver & Company → Onward",
     "Oliver & Company → Onward → Pocahontas"
+  ],
+  [
+    "What is the release order of Coco, Ratatouille, Tangled, earliest first?",
+    "Ratatouille → Tangled → Coco",
+    "Tangled → Ratatouille → Coco",
+    "Ratatouille → Coco → Tangled",
+    "Coco → Ratatouille → Tangled"
+  ],
+  [
+    "What is the release order of Aladdin, Dumbo, Toy Story 4, earliest first?",
+    "Dumbo → Aladdin → Toy Story 4",
+    "Dumbo → Toy Story 4 → Aladdin",
+    "Toy Story 4 → Dumbo → Aladdin",
+    "Aladdin → Dumbo → Toy Story 4"
+  ],
+  [
+    "What is the release order of Brave, Encanto, Turning Red, earliest first?",
+    "Brave → Encanto → Turning Red",
+    "Turning Red → Brave → Encanto",
+    "Turning Red → Encanto → Brave",
+    "Brave → Turning Red → Encanto"
+  ],
+  [
+    "What is the release order of Inside Out, Snow White and the Seven Dwarfs, The Hunchback of Notre Dame, earliest first?",
+    "Snow White and the Seven Dwarfs → The Hunchback of Notre Dame → Inside Out",
+    "The Hunchback of Notre Dame → Inside Out → Snow White and the Seven Dwarfs",
+    "Inside Out → The Hunchback of Notre Dame → Snow White and the Seven Dwarfs",
+    "Inside Out → Snow White and the Seven Dwarfs → The Hunchback of Notre Dame"
+  ],
+  [
+    "What is the release order of Brother Bear, Inside Out 2, Lady and the Tramp, earliest first?",
+    "Lady and the Tramp → Brother Bear → Inside Out 2",
+    "Brother Bear → Lady and the Tramp → Inside Out 2",
+    "Lady and the Tramp → Inside Out 2 → Brother Bear",
+    "Inside Out 2 → Brother Bear → Lady and the Tramp"
+  ],
+  [
+    "What is the release order of Bambi, Dumbo, Toy Story 4, earliest first?",
+    "Dumbo → Bambi → Toy Story 4",
+    "Dumbo → Toy Story 4 → Bambi",
+    "Toy Story 4 → Dumbo → Bambi",
+    "Bambi → Dumbo → Toy Story 4"
+  ],
+  [
+    "What is the release order of Inside Out, Inside Out 2, Sleeping Beauty, earliest first?",
+    "Sleeping Beauty → Inside Out → Inside Out 2",
+    "Inside Out → Sleeping Beauty → Inside Out 2",
+    "Inside Out → Inside Out 2 → Sleeping Beauty",
+    "Inside Out 2 → Inside Out → Sleeping Beauty"
+  ],
+  [
+    "What is the release order of Brother Bear, Ratatouille, The Aristocats, earliest first?",
+    "The Aristocats → Brother Bear → Ratatouille",
+    "Brother Bear → Ratatouille → The Aristocats",
+    "Ratatouille → Brother Bear → The Aristocats",
+    "Brother Bear → The Aristocats → Ratatouille"
+  ],
+  [
+    "What is the release order of Cinderella, Snow White and the Seven Dwarfs, The Rescuers, earliest first?",
+    "Snow White and the Seven Dwarfs → Cinderella → The Rescuers",
+    "Cinderella → The Rescuers → Snow White and the Seven Dwarfs",
+    "Snow White and the Seven Dwarfs → The Rescuers → Cinderella",
+    "The Rescuers → Snow White and the Seven Dwarfs → Cinderella"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, Frozen, The Jungle Book, earliest first?",
+    "Alice in Wonderland → The Jungle Book → Frozen",
+    "Frozen → The Jungle Book → Alice in Wonderland",
+    "Alice in Wonderland → Frozen → The Jungle Book",
+    "Frozen → Alice in Wonderland → The Jungle Book"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, Dumbo, Tangled, earliest first?",
+    "Dumbo → Alice in Wonderland → Tangled",
+    "Tangled → Dumbo → Alice in Wonderland",
+    "Tangled → Alice in Wonderland → Dumbo",
+    "Alice in Wonderland → Dumbo → Tangled"
+  ],
+  [
+    "What is the release order of Big Hero 6, Sleeping Beauty, Toy Story 4, earliest first?",
+    "Sleeping Beauty → Big Hero 6 → Toy Story 4",
+    "Toy Story 4 → Big Hero 6 → Sleeping Beauty",
+    "Sleeping Beauty → Toy Story 4 → Big Hero 6",
+    "Big Hero 6 → Toy Story 4 → Sleeping Beauty"
+  ],
+  [
+    "What is the release order of Atlantis: The Lost Empire, Inside Out 2, The Little Mermaid, earliest first?",
+    "The Little Mermaid → Atlantis: The Lost Empire → Inside Out 2",
+    "Atlantis: The Lost Empire → The Little Mermaid → Inside Out 2",
+    "The Little Mermaid → Inside Out 2 → Atlantis: The Lost Empire",
+    "Atlantis: The Lost Empire → Inside Out 2 → The Little Mermaid"
+  ],
+  [
+    "What is the release order of Aladdin, Oliver & Company, The Jungle Book, earliest first?",
+    "The Jungle Book → Oliver & Company → Aladdin",
+    "Aladdin → Oliver & Company → The Jungle Book",
+    "Oliver & Company → The Jungle Book → Aladdin",
+    "The Jungle Book → Aladdin → Oliver & Company"
+  ],
+  [
+    "What is the release order of Chicken Little, The Jungle Book, The Rescuers, earliest first?",
+    "The Jungle Book → The Rescuers → Chicken Little",
+    "Chicken Little → The Jungle Book → The Rescuers",
+    "The Rescuers → Chicken Little → The Jungle Book",
+    "Chicken Little → The Rescuers → The Jungle Book"
+  ],
+  [
+    "What is the release order of Encanto, Snow White and the Seven Dwarfs, The Little Mermaid, earliest first?",
+    "Snow White and the Seven Dwarfs → The Little Mermaid → Encanto",
+    "The Little Mermaid → Encanto → Snow White and the Seven Dwarfs",
+    "Snow White and the Seven Dwarfs → Encanto → The Little Mermaid",
+    "The Little Mermaid → Snow White and the Seven Dwarfs → Encanto"
+  ],
+  [
+    "What is the release order of Coco, Lady and the Tramp, Turning Red, earliest first?",
+    "Lady and the Tramp → Coco → Turning Red",
+    "Turning Red → Coco → Lady and the Tramp",
+    "Lady and the Tramp → Turning Red → Coco",
+    "Coco → Lady and the Tramp → Turning Red"
+  ],
+  [
+    "What is the release order of Cars 2, Snow White and the Seven Dwarfs, The Jungle Book, earliest first?",
+    "Snow White and the Seven Dwarfs → The Jungle Book → Cars 2",
+    "Cars 2 → Snow White and the Seven Dwarfs → The Jungle Book",
+    "Cars 2 → The Jungle Book → Snow White and the Seven Dwarfs",
+    "The Jungle Book → Snow White and the Seven Dwarfs → Cars 2"
+  ],
+  [
+    "What is the release order of Coco, One Hundred and One Dalmatians, Turning Red, earliest first?",
+    "One Hundred and One Dalmatians → Coco → Turning Red",
+    "Turning Red → One Hundred and One Dalmatians → Coco",
+    "Coco → Turning Red → One Hundred and One Dalmatians",
+    "One Hundred and One Dalmatians → Turning Red → Coco"
+  ],
+  [
+    "What is the release order of Lilo & Stitch, Oliver & Company, The Fox and the Hound, earliest first?",
+    "The Fox and the Hound → Oliver & Company → Lilo & Stitch",
+    "Oliver & Company → Lilo & Stitch → The Fox and the Hound",
+    "Oliver & Company → The Fox and the Hound → Lilo & Stitch",
+    "Lilo & Stitch → The Fox and the Hound → Oliver & Company"
+  ],
+  [
+    "What is the release order of Encanto, Toy Story 4, Turning Red, earliest first?",
+    "Toy Story 4 → Encanto → Turning Red",
+    "Encanto → Turning Red → Toy Story 4",
+    "Encanto → Toy Story 4 → Turning Red",
+    "Turning Red → Toy Story 4 → Encanto"
+  ],
+  [
+    "What is the release order of Inside Out, Onward, Tangled, earliest first?",
+    "Tangled → Inside Out → Onward",
+    "Inside Out → Onward → Tangled",
+    "Tangled → Onward → Inside Out",
+    "Inside Out → Tangled → Onward"
+  ],
+  [
+    "What is the release order of Oliver & Company, Robin Hood, The Great Mouse Detective, earliest first?",
+    "Robin Hood → The Great Mouse Detective → Oliver & Company",
+    "Robin Hood → Oliver & Company → The Great Mouse Detective",
+    "Oliver & Company → Robin Hood → The Great Mouse Detective",
+    "The Great Mouse Detective → Robin Hood → Oliver & Company"
+  ],
+  [
+    "What is the release order of Chicken Little, The Emperor’s New Groove, Up, earliest first?",
+    "The Emperor’s New Groove → Chicken Little → Up",
+    "Chicken Little → The Emperor’s New Groove → Up",
+    "The Emperor’s New Groove → Up → Chicken Little",
+    "Up → The Emperor’s New Groove → Chicken Little"
+  ],
+  [
+    "What is the release order of Aladdin, Dumbo, The Hunchback of Notre Dame, earliest first?",
+    "Dumbo → Aladdin → The Hunchback of Notre Dame",
+    "Dumbo → The Hunchback of Notre Dame → Aladdin",
+    "The Hunchback of Notre Dame → Aladdin → Dumbo",
+    "The Hunchback of Notre Dame → Dumbo → Aladdin"
+  ],
+  [
+    "What is the release order of Hercules, Peter Pan, The Fox and the Hound, earliest first?",
+    "Peter Pan → The Fox and the Hound → Hercules",
+    "Hercules → The Fox and the Hound → Peter Pan",
+    "Hercules → Peter Pan → The Fox and the Hound",
+    "Peter Pan → Hercules → The Fox and the Hound"
+  ],
+  [
+    "What is the release order of Bambi, Pocahontas, The Lion King, earliest first?",
+    "Bambi → The Lion King → Pocahontas",
+    "The Lion King → Pocahontas → Bambi",
+    "Pocahontas → Bambi → The Lion King",
+    "Pocahontas → The Lion King → Bambi"
+  ],
+  [
+    "What is the release order of Big Hero 6, Mulan, Sleeping Beauty, earliest first?",
+    "Sleeping Beauty → Mulan → Big Hero 6",
+    "Mulan → Sleeping Beauty → Big Hero 6",
+    "Mulan → Big Hero 6 → Sleeping Beauty",
+    "Big Hero 6 → Sleeping Beauty → Mulan"
+  ],
+  [
+    "What is the release order of Cars 2, The Jungle Book, Up, earliest first?",
+    "The Jungle Book → Up → Cars 2",
+    "Cars 2 → The Jungle Book → Up",
+    "Up → Cars 2 → The Jungle Book",
+    "The Jungle Book → Cars 2 → Up"
+  ],
+  [
+    "What is the release order of Onward, The Incredibles, WALL-E, earliest first?",
+    "The Incredibles → WALL-E → Onward",
+    "Onward → The Incredibles → WALL-E",
+    "WALL-E → The Incredibles → Onward",
+    "WALL-E → Onward → The Incredibles"
+  ],
+  [
+    "What is the release order of Pocahontas, Snow White and the Seven Dwarfs, Toy Story 4, earliest first?",
+    "Snow White and the Seven Dwarfs → Pocahontas → Toy Story 4",
+    "Snow White and the Seven Dwarfs → Toy Story 4 → Pocahontas",
+    "Toy Story 4 → Snow White and the Seven Dwarfs → Pocahontas",
+    "Toy Story 4 → Pocahontas → Snow White and the Seven Dwarfs"
+  ],
+  [
+    "What is the release order of Bambi, Cars, Snow White and the Seven Dwarfs, earliest first?",
+    "Snow White and the Seven Dwarfs → Bambi → Cars",
+    "Cars → Bambi → Snow White and the Seven Dwarfs",
+    "Cars → Snow White and the Seven Dwarfs → Bambi",
+    "Bambi → Cars → Snow White and the Seven Dwarfs"
+  ],
+  [
+    "What is the release order of Brave, Robin Hood, Up, earliest first?",
+    "Robin Hood → Up → Brave",
+    "Brave → Robin Hood → Up",
+    "Brave → Up → Robin Hood",
+    "Robin Hood → Brave → Up"
+  ],
+  [
+    "What is the release order of Beauty and the Beast, Onward, The Jungle Book, earliest first?",
+    "The Jungle Book → Beauty and the Beast → Onward",
+    "Beauty and the Beast → The Jungle Book → Onward",
+    "The Jungle Book → Onward → Beauty and the Beast",
+    "Onward → The Jungle Book → Beauty and the Beast"
+  ],
+  [
+    "What is the release order of Atlantis: The Lost Empire, Tangled, Toy Story 4, earliest first?",
+    "Atlantis: The Lost Empire → Tangled → Toy Story 4",
+    "Toy Story 4 → Atlantis: The Lost Empire → Tangled",
+    "Tangled → Toy Story 4 → Atlantis: The Lost Empire",
+    "Toy Story 4 → Tangled → Atlantis: The Lost Empire"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, Beauty and the Beast, Pocahontas, earliest first?",
+    "Alice in Wonderland → Beauty and the Beast → Pocahontas",
+    "Alice in Wonderland → Pocahontas → Beauty and the Beast",
+    "Beauty and the Beast → Pocahontas → Alice in Wonderland",
+    "Beauty and the Beast → Alice in Wonderland → Pocahontas"
+  ],
+  [
+    "What is the release order of Mulan, Tangled, Up, earliest first?",
+    "Mulan → Up → Tangled",
+    "Mulan → Tangled → Up",
+    "Tangled → Mulan → Up",
+    "Up → Mulan → Tangled"
+  ],
+  [
+    "What is the release order of Robin Hood, The Little Mermaid, WALL-E, earliest first?",
+    "Robin Hood → The Little Mermaid → WALL-E",
+    "WALL-E → The Little Mermaid → Robin Hood",
+    "The Little Mermaid → WALL-E → Robin Hood",
+    "WALL-E → Robin Hood → The Little Mermaid"
+  ],
+  [
+    "What is the release order of Chicken Little, The Lion King, Zootopia, earliest first?",
+    "The Lion King → Chicken Little → Zootopia",
+    "The Lion King → Zootopia → Chicken Little",
+    "Zootopia → Chicken Little → The Lion King",
+    "Chicken Little → The Lion King → Zootopia"
+  ],
+  [
+    "What is the release order of Cars, Chicken Little, Inside Out, earliest first?",
+    "Chicken Little → Cars → Inside Out",
+    "Inside Out → Cars → Chicken Little",
+    "Chicken Little → Inside Out → Cars",
+    "Cars → Chicken Little → Inside Out"
+  ],
+  [
+    "What is the release order of Brave, Cars 2, The Emperor’s New Groove, earliest first?",
+    "The Emperor’s New Groove → Cars 2 → Brave",
+    "Brave → Cars 2 → The Emperor’s New Groove",
+    "Cars 2 → Brave → The Emperor’s New Groove",
+    "The Emperor’s New Groove → Brave → Cars 2"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, One Hundred and One Dalmatians, The Little Mermaid, earliest first?",
+    "Alice in Wonderland → One Hundred and One Dalmatians → The Little Mermaid",
+    "The Little Mermaid → One Hundred and One Dalmatians → Alice in Wonderland",
+    "Alice in Wonderland → The Little Mermaid → One Hundred and One Dalmatians",
+    "The Little Mermaid → Alice in Wonderland → One Hundred and One Dalmatians"
+  ],
+  [
+    "What is the release order of Bambi, Chicken Little, Coco, earliest first?",
+    "Bambi → Chicken Little → Coco",
+    "Bambi → Coco → Chicken Little",
+    "Coco → Bambi → Chicken Little",
+    "Coco → Chicken Little → Bambi"
+  ],
+  [
+    "What is the release order of Oliver & Company, The Rescuers, The Sword in the Stone, earliest first?",
+    "The Sword in the Stone → The Rescuers → Oliver & Company",
+    "Oliver & Company → The Sword in the Stone → The Rescuers",
+    "The Rescuers → Oliver & Company → The Sword in the Stone",
+    "The Sword in the Stone → Oliver & Company → The Rescuers"
+  ],
+  [
+    "What is the release order of Chicken Little, Cinderella, The Hunchback of Notre Dame, earliest first?",
+    "Cinderella → The Hunchback of Notre Dame → Chicken Little",
+    "Cinderella → Chicken Little → The Hunchback of Notre Dame",
+    "The Hunchback of Notre Dame → Cinderella → Chicken Little",
+    "Chicken Little → Cinderella → The Hunchback of Notre Dame"
+  ],
+  [
+    "What is the release order of Brave, Coco, One Hundred and One Dalmatians, earliest first?",
+    "One Hundred and One Dalmatians → Brave → Coco",
+    "Coco → Brave → One Hundred and One Dalmatians",
+    "One Hundred and One Dalmatians → Coco → Brave",
+    "Coco → One Hundred and One Dalmatians → Brave"
+  ],
+  [
+    "What is the release order of Cars 2, Coco, The Fox and the Hound, earliest first?",
+    "The Fox and the Hound → Cars 2 → Coco",
+    "Cars 2 → The Fox and the Hound → Coco",
+    "The Fox and the Hound → Coco → Cars 2",
+    "Cars 2 → Coco → The Fox and the Hound"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, The Aristocats, The Black Cauldron, earliest first?",
+    "Alice in Wonderland → The Aristocats → The Black Cauldron",
+    "The Aristocats → The Black Cauldron → Alice in Wonderland",
+    "The Black Cauldron → The Aristocats → Alice in Wonderland",
+    "The Black Cauldron → Alice in Wonderland → The Aristocats"
+  ],
+  [
+    "What is the release order of Cars 2, Cinderella, Robin Hood, earliest first?",
+    "Cinderella → Robin Hood → Cars 2",
+    "Cars 2 → Cinderella → Robin Hood",
+    "Robin Hood → Cinderella → Cars 2",
+    "Cinderella → Cars 2 → Robin Hood"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, Incredibles 2, Up, earliest first?",
+    "Alice in Wonderland → Up → Incredibles 2",
+    "Up → Incredibles 2 → Alice in Wonderland",
+    "Incredibles 2 → Alice in Wonderland → Up",
+    "Up → Alice in Wonderland → Incredibles 2"
+  ],
+  [
+    "What is the release order of Aladdin, Incredibles 2, Zootopia, earliest first?",
+    "Aladdin → Zootopia → Incredibles 2",
+    "Zootopia → Aladdin → Incredibles 2",
+    "Incredibles 2 → Aladdin → Zootopia",
+    "Zootopia → Incredibles 2 → Aladdin"
+  ],
+  [
+    "What is the release order of Brother Bear, Chicken Little, Incredibles 2, earliest first?",
+    "Brother Bear → Chicken Little → Incredibles 2",
+    "Chicken Little → Incredibles 2 → Brother Bear",
+    "Incredibles 2 → Chicken Little → Brother Bear",
+    "Incredibles 2 → Brother Bear → Chicken Little"
+  ],
+  [
+    "What is the release order of Aladdin, Inside Out, The Lion King, earliest first?",
+    "Aladdin → The Lion King → Inside Out",
+    "Aladdin → Inside Out → The Lion King",
+    "Inside Out → Aladdin → The Lion King",
+    "The Lion King → Aladdin → Inside Out"
+  ],
+  [
+    "What is the release order of Inside Out, Tarzan, The Lion King, earliest first?",
+    "The Lion King → Tarzan → Inside Out",
+    "Tarzan → The Lion King → Inside Out",
+    "The Lion King → Inside Out → Tarzan",
+    "Inside Out → The Lion King → Tarzan"
+  ],
+  [
+    "What is the release order of Inside Out 2, The Fox and the Hound, The Little Mermaid, earliest first?",
+    "The Fox and the Hound → The Little Mermaid → Inside Out 2",
+    "Inside Out 2 → The Fox and the Hound → The Little Mermaid",
+    "The Fox and the Hound → Inside Out 2 → The Little Mermaid",
+    "Inside Out 2 → The Little Mermaid → The Fox and the Hound"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, Encanto, The Little Mermaid, earliest first?",
+    "Alice in Wonderland → The Little Mermaid → Encanto",
+    "Alice in Wonderland → Encanto → The Little Mermaid",
+    "The Little Mermaid → Alice in Wonderland → Encanto",
+    "Encanto → Alice in Wonderland → The Little Mermaid"
+  ],
+  [
+    "What is the release order of Atlantis: The Lost Empire, Chicken Little, Mulan, earliest first?",
+    "Mulan → Atlantis: The Lost Empire → Chicken Little",
+    "Atlantis: The Lost Empire → Mulan → Chicken Little",
+    "Mulan → Chicken Little → Atlantis: The Lost Empire",
+    "Atlantis: The Lost Empire → Chicken Little → Mulan"
+  ],
+  [
+    "What is the release order of Incredibles 2, Mulan, The Jungle Book, earliest first?",
+    "The Jungle Book → Mulan → Incredibles 2",
+    "Incredibles 2 → Mulan → The Jungle Book",
+    "Mulan → Incredibles 2 → The Jungle Book",
+    "Incredibles 2 → The Jungle Book → Mulan"
+  ],
+  [
+    "What is the release order of Bambi, Pinocchio, The Jungle Book, earliest first?",
+    "Pinocchio → Bambi → The Jungle Book",
+    "Bambi → The Jungle Book → Pinocchio",
+    "Bambi → Pinocchio → The Jungle Book",
+    "Pinocchio → The Jungle Book → Bambi"
+  ],
+  [
+    "What is the release order of Bambi, Onward, Pinocchio, earliest first?",
+    "Pinocchio → Bambi → Onward",
+    "Onward → Bambi → Pinocchio",
+    "Onward → Pinocchio → Bambi",
+    "Bambi → Pinocchio → Onward"
+  ],
+  [
+    "What is the release order of Snow White and the Seven Dwarfs, The Aristocats, Toy Story 4, earliest first?",
+    "Snow White and the Seven Dwarfs → The Aristocats → Toy Story 4",
+    "Toy Story 4 → The Aristocats → Snow White and the Seven Dwarfs",
+    "The Aristocats → Snow White and the Seven Dwarfs → Toy Story 4",
+    "Toy Story 4 → Snow White and the Seven Dwarfs → The Aristocats"
+  ],
+  [
+    "What is the release order of Bambi, Lady and the Tramp, Zootopia, earliest first?",
+    "Bambi → Lady and the Tramp → Zootopia",
+    "Zootopia → Bambi → Lady and the Tramp",
+    "Bambi → Zootopia → Lady and the Tramp",
+    "Lady and the Tramp → Bambi → Zootopia"
+  ],
+  [
+    "What is the release order of Big Hero 6, Onward, Tangled, earliest first?",
+    "Tangled → Big Hero 6 → Onward",
+    "Big Hero 6 → Onward → Tangled",
+    "Big Hero 6 → Tangled → Onward",
+    "Onward → Tangled → Big Hero 6"
+  ],
+  [
+    "What is the release order of Brave, Lilo & Stitch, The Fox and the Hound, earliest first?",
+    "The Fox and the Hound → Lilo & Stitch → Brave",
+    "Lilo & Stitch → Brave → The Fox and the Hound",
+    "The Fox and the Hound → Brave → Lilo & Stitch",
+    "Brave → Lilo & Stitch → The Fox and the Hound"
+  ],
+  [
+    "What is the release order of Cinderella, Inside Out 2, Oliver & Company, earliest first?",
+    "Cinderella → Oliver & Company → Inside Out 2",
+    "Inside Out 2 → Cinderella → Oliver & Company",
+    "Inside Out 2 → Oliver & Company → Cinderella",
+    "Oliver & Company → Cinderella → Inside Out 2"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, Oliver & Company, Toy Story 4, earliest first?",
+    "Alice in Wonderland → Oliver & Company → Toy Story 4",
+    "Oliver & Company → Alice in Wonderland → Toy Story 4",
+    "Toy Story 4 → Oliver & Company → Alice in Wonderland",
+    "Alice in Wonderland → Toy Story 4 → Oliver & Company"
+  ],
+  [
+    "What is the release order of Oliver & Company, Ratatouille, Up, earliest first?",
+    "Oliver & Company → Ratatouille → Up",
+    "Up → Oliver & Company → Ratatouille",
+    "Oliver & Company → Up → Ratatouille",
+    "Ratatouille → Oliver & Company → Up"
+  ],
+  [
+    "What is the release order of Big Hero 6, The Incredibles, Zootopia, earliest first?",
+    "The Incredibles → Big Hero 6 → Zootopia",
+    "Big Hero 6 → The Incredibles → Zootopia",
+    "Zootopia → Big Hero 6 → The Incredibles",
+    "The Incredibles → Zootopia → Big Hero 6"
+  ],
+  [
+    "What is the release order of Inside Out 2, The Fox and the Hound, The Rescuers, earliest first?",
+    "The Rescuers → The Fox and the Hound → Inside Out 2",
+    "The Fox and the Hound → The Rescuers → Inside Out 2",
+    "The Rescuers → Inside Out 2 → The Fox and the Hound",
+    "Inside Out 2 → The Rescuers → The Fox and the Hound"
+  ],
+  [
+    "What is the release order of Peter Pan, Sleeping Beauty, The Little Mermaid, earliest first?",
+    "Peter Pan → Sleeping Beauty → The Little Mermaid",
+    "Sleeping Beauty → The Little Mermaid → Peter Pan",
+    "The Little Mermaid → Sleeping Beauty → Peter Pan",
+    "The Little Mermaid → Peter Pan → Sleeping Beauty"
+  ],
+  [
+    "What is the release order of Bambi, One Hundred and One Dalmatians, The Jungle Book, earliest first?",
+    "Bambi → One Hundred and One Dalmatians → The Jungle Book",
+    "The Jungle Book → Bambi → One Hundred and One Dalmatians",
+    "One Hundred and One Dalmatians → Bambi → The Jungle Book",
+    "Bambi → The Jungle Book → One Hundred and One Dalmatians"
+  ],
+  [
+    "What is the release order of Hercules, Pocahontas, The Fox and the Hound, earliest first?",
+    "The Fox and the Hound → Pocahontas → Hercules",
+    "Hercules → Pocahontas → The Fox and the Hound",
+    "The Fox and the Hound → Hercules → Pocahontas",
+    "Pocahontas → Hercules → The Fox and the Hound"
+  ],
+  [
+    "What is the release order of Pinocchio, The Emperor’s New Groove, The Jungle Book, earliest first?",
+    "Pinocchio → The Jungle Book → The Emperor’s New Groove",
+    "The Jungle Book → Pinocchio → The Emperor’s New Groove",
+    "The Jungle Book → The Emperor’s New Groove → Pinocchio",
+    "Pinocchio → The Emperor’s New Groove → The Jungle Book"
+  ],
+  [
+    "What is the release order of Lilo & Stitch, Snow White and the Seven Dwarfs, Up, earliest first?",
+    "Snow White and the Seven Dwarfs → Lilo & Stitch → Up",
+    "Up → Lilo & Stitch → Snow White and the Seven Dwarfs",
+    "Lilo & Stitch → Snow White and the Seven Dwarfs → Up",
+    "Lilo & Stitch → Up → Snow White and the Seven Dwarfs"
+  ],
+  [
+    "What is the release order of Brother Bear, The Lion King, The Rescuers, earliest first?",
+    "The Rescuers → The Lion King → Brother Bear",
+    "Brother Bear → The Lion King → The Rescuers",
+    "The Lion King → The Rescuers → Brother Bear",
+    "The Lion King → Brother Bear → The Rescuers"
+  ],
+  [
+    "What is the release order of Onward, Ratatouille, The Incredibles, earliest first?",
+    "The Incredibles → Ratatouille → Onward",
+    "Onward → Ratatouille → The Incredibles",
+    "The Incredibles → Onward → Ratatouille",
+    "Ratatouille → The Incredibles → Onward"
+  ],
+  [
+    "What is the release order of Brother Bear, Inside Out 2, The Black Cauldron, earliest first?",
+    "The Black Cauldron → Brother Bear → Inside Out 2",
+    "Brother Bear → Inside Out 2 → The Black Cauldron",
+    "Inside Out 2 → Brother Bear → The Black Cauldron",
+    "Inside Out 2 → The Black Cauldron → Brother Bear"
+  ],
+  [
+    "What is the release order of Big Hero 6, Inside Out, The Jungle Book, earliest first?",
+    "The Jungle Book → Big Hero 6 → Inside Out",
+    "Inside Out → Big Hero 6 → The Jungle Book",
+    "The Jungle Book → Inside Out → Big Hero 6",
+    "Inside Out → The Jungle Book → Big Hero 6"
+  ],
+  [
+    "What is the release order of Cars, Mulan, Peter Pan, earliest first?",
+    "Peter Pan → Mulan → Cars",
+    "Cars → Peter Pan → Mulan",
+    "Mulan → Cars → Peter Pan",
+    "Mulan → Peter Pan → Cars"
+  ],
+  [
+    "What is the release order of Atlantis: The Lost Empire, Beauty and the Beast, Hercules, earliest first?",
+    "Beauty and the Beast → Hercules → Atlantis: The Lost Empire",
+    "Beauty and the Beast → Atlantis: The Lost Empire → Hercules",
+    "Atlantis: The Lost Empire → Beauty and the Beast → Hercules",
+    "Hercules → Beauty and the Beast → Atlantis: The Lost Empire"
+  ],
+  [
+    "What is the release order of Big Hero 6, Incredibles 2, Turning Red, earliest first?",
+    "Big Hero 6 → Incredibles 2 → Turning Red",
+    "Turning Red → Big Hero 6 → Incredibles 2",
+    "Incredibles 2 → Big Hero 6 → Turning Red",
+    "Incredibles 2 → Turning Red → Big Hero 6"
+  ],
+  [
+    "What is the release order of The Emperor’s New Groove, The Fox and the Hound, Up, earliest first?",
+    "The Fox and the Hound → The Emperor’s New Groove → Up",
+    "Up → The Emperor’s New Groove → The Fox and the Hound",
+    "Up → The Fox and the Hound → The Emperor’s New Groove",
+    "The Fox and the Hound → Up → The Emperor’s New Groove"
+  ],
+  [
+    "What is the release order of Atlantis: The Lost Empire, Oliver & Company, The Incredibles, earliest first?",
+    "Oliver & Company → Atlantis: The Lost Empire → The Incredibles",
+    "Atlantis: The Lost Empire → The Incredibles → Oliver & Company",
+    "Atlantis: The Lost Empire → Oliver & Company → The Incredibles",
+    "Oliver & Company → The Incredibles → Atlantis: The Lost Empire"
+  ],
+  [
+    "What is the release order of Big Hero 6, Brother Bear, Hercules, earliest first?",
+    "Hercules → Brother Bear → Big Hero 6",
+    "Big Hero 6 → Brother Bear → Hercules",
+    "Brother Bear → Hercules → Big Hero 6",
+    "Brother Bear → Big Hero 6 → Hercules"
+  ],
+  [
+    "What is the release order of Dumbo, Lady and the Tramp, The Great Mouse Detective, earliest first?",
+    "Dumbo → Lady and the Tramp → The Great Mouse Detective",
+    "Lady and the Tramp → The Great Mouse Detective → Dumbo",
+    "The Great Mouse Detective → Dumbo → Lady and the Tramp",
+    "Lady and the Tramp → Dumbo → The Great Mouse Detective"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, Brave, Frozen, earliest first?",
+    "Alice in Wonderland → Brave → Frozen",
+    "Frozen → Alice in Wonderland → Brave",
+    "Brave → Frozen → Alice in Wonderland",
+    "Frozen → Brave → Alice in Wonderland"
+  ],
+  [
+    "What is the release order of Lilo & Stitch, The Hunchback of Notre Dame, Zootopia, earliest first?",
+    "The Hunchback of Notre Dame → Lilo & Stitch → Zootopia",
+    "Zootopia → The Hunchback of Notre Dame → Lilo & Stitch",
+    "Lilo & Stitch → The Hunchback of Notre Dame → Zootopia",
+    "The Hunchback of Notre Dame → Zootopia → Lilo & Stitch"
+  ],
+  [
+    "What is the release order of Beauty and the Beast, Sleeping Beauty, The Jungle Book, earliest first?",
+    "Sleeping Beauty → The Jungle Book → Beauty and the Beast",
+    "Beauty and the Beast → The Jungle Book → Sleeping Beauty",
+    "The Jungle Book → Beauty and the Beast → Sleeping Beauty",
+    "The Jungle Book → Sleeping Beauty → Beauty and the Beast"
+  ],
+  [
+    "What is the release order of Inside Out, Oliver & Company, Zootopia, earliest first?",
+    "Oliver & Company → Inside Out → Zootopia",
+    "Oliver & Company → Zootopia → Inside Out",
+    "Zootopia → Inside Out → Oliver & Company",
+    "Inside Out → Zootopia → Oliver & Company"
+  ],
+  [
+    "What is the release order of Alice in Wonderland, The Little Mermaid, The Sword in the Stone, earliest first?",
+    "Alice in Wonderland → The Sword in the Stone → The Little Mermaid",
+    "The Sword in the Stone → The Little Mermaid → Alice in Wonderland",
+    "The Sword in the Stone → Alice in Wonderland → The Little Mermaid",
+    "Alice in Wonderland → The Little Mermaid → The Sword in the Stone"
+  ],
+  [
+    "What is the release order of Bambi, Pocahontas, WALL-E, earliest first?",
+    "Bambi → Pocahontas → WALL-E",
+    "WALL-E → Bambi → Pocahontas",
+    "WALL-E → Pocahontas → Bambi",
+    "Pocahontas → Bambi → WALL-E"
+  ],
+  [
+    "What is the release order of Ratatouille, Snow White and the Seven Dwarfs, The Great Mouse Detective, earliest first?",
+    "Snow White and the Seven Dwarfs → The Great Mouse Detective → Ratatouille",
+    "Snow White and the Seven Dwarfs → Ratatouille → The Great Mouse Detective",
+    "The Great Mouse Detective → Snow White and the Seven Dwarfs → Ratatouille",
+    "The Great Mouse Detective → Ratatouille → Snow White and the Seven Dwarfs"
+  ],
+  [
+    "What is the release order of Cars, Robin Hood, The Great Mouse Detective, earliest first?",
+    "Robin Hood → The Great Mouse Detective → Cars",
+    "Robin Hood → Cars → The Great Mouse Detective",
+    "The Great Mouse Detective → Cars → Robin Hood",
+    "Cars → Robin Hood → The Great Mouse Detective"
+  ],
+  [
+    "What is the release order of Brother Bear, Chicken Little, Pocahontas, earliest first?",
+    "Pocahontas → Brother Bear → Chicken Little",
+    "Brother Bear → Chicken Little → Pocahontas",
+    "Chicken Little → Pocahontas → Brother Bear",
+    "Pocahontas → Chicken Little → Brother Bear"
+  ],
+  [
+    "What is the release order of Atlantis: The Lost Empire, Encanto, The Great Mouse Detective, earliest first?",
+    "The Great Mouse Detective → Atlantis: The Lost Empire → Encanto",
+    "Atlantis: The Lost Empire → Encanto → The Great Mouse Detective",
+    "Encanto → The Great Mouse Detective → Atlantis: The Lost Empire",
+    "Atlantis: The Lost Empire → The Great Mouse Detective → Encanto"
+  ],
+  [
+    "What is the release order of Atlantis: The Lost Empire, Lady and the Tramp, Robin Hood, earliest first?",
+    "Lady and the Tramp → Robin Hood → Atlantis: The Lost Empire",
+    "Lady and the Tramp → Atlantis: The Lost Empire → Robin Hood",
+    "Robin Hood → Lady and the Tramp → Atlantis: The Lost Empire",
+    "Atlantis: The Lost Empire → Robin Hood → Lady and the Tramp"
+  ],
+  [
+    "What is the release order of Brave, The Black Cauldron, The Sword in the Stone, earliest first?",
+    "The Sword in the Stone → The Black Cauldron → Brave",
+    "Brave → The Sword in the Stone → The Black Cauldron",
+    "The Black Cauldron → Brave → The Sword in the Stone",
+    "Brave → The Black Cauldron → The Sword in the Stone"
+  ],
+  [
+    "What is the release order of Ratatouille, Sleeping Beauty, Zootopia, earliest first?",
+    "Sleeping Beauty → Ratatouille → Zootopia",
+    "Zootopia → Ratatouille → Sleeping Beauty",
+    "Ratatouille → Sleeping Beauty → Zootopia",
+    "Zootopia → Sleeping Beauty → Ratatouille"
+  ],
+  [
+    "What is the release order of Bambi, Hercules, The Fox and the Hound, earliest first?",
+    "Bambi → The Fox and the Hound → Hercules",
+    "Bambi → Hercules → The Fox and the Hound",
+    "The Fox and the Hound → Hercules → Bambi",
+    "Hercules → Bambi → The Fox and the Hound"
+  ],
+  [
+    "What is the release order of The Black Cauldron, The Jungle Book, Up, earliest first?",
+    "The Jungle Book → The Black Cauldron → Up",
+    "The Black Cauldron → The Jungle Book → Up",
+    "Up → The Black Cauldron → The Jungle Book",
+    "Up → The Jungle Book → The Black Cauldron"
   ]
 ]
